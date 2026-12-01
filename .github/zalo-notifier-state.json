@@ -152,8 +152,10 @@
       "sentAt": "2026-12-01T04:15:26.417Z"
     },
     "facebook:1314701205068419_122115557463517384": {
-      "status": "sending",
-      "url": "https://www.facebook.com/122102620425517384/posts/122115557463517384"
+      "status": "sent",
+      "url": "https://www.facebook.com/122102620425517384/posts/122115557463517384",
+      "message_id": "79bd31904ea861f138be",
+      "sentAt": "2026-12-01T07:00:37.585Z"
     }
   },
   "facebookInitialized": true,
